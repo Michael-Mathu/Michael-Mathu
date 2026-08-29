@@ -41,15 +41,13 @@ I sit at the intersection of **IT, Cybersecurity, E-Mobility, and Media Producti
 <td width="50%" valign="top">
 
 **[🏃 Mwendo (M-Run-3.0)](https://github.com/Michael-Mathu/M-Run-3.0)**
-GPS running tracker with a deterministic Kalman-filtered GPS pipeline, offline-first SQLite storage, and a "Beat the Legends" mode that races you against pacing models of Kipchoge, Kiptum, and other East African greats. Go + PostGIS + Redis backend.
-`Flutter` `Dart` `Go` `PostGIS`
+GPS running tracker with a deterministic Kalman-filtered GPS pipeline, offline-first SQLite storage, and a "Beat the Legends" mode that races you against pacing models of Kipchoge, Kiptum, and other East African greats. 
 
 </td>
 <td width="50%" valign="top">
 
 **[🗣️ Bobea Ndimi](https://github.com/Michael-Mathu/-Bobea-Ndimi)**
 A Duolingo-inspired, offline-first language-learning PWA teaching Spanish, Mandarin, Traditional Chinese, and Kiswahili — complete with FSRS spaced repetition, 12 exercise types, and stroke-tracing for Hanzi.
-`Next.js` `React` `TypeScript` `Supabase`
 
 </td>
 </tr>
@@ -57,14 +55,12 @@ A Duolingo-inspired, offline-first language-learning PWA teaching Spanish, Manda
 <td width="50%" valign="top">
 
 **[🎵 Athu Music D](https://github.com/Michael-Mathu/athu-music-d)**
-An ultra-fast, offline-first desktop music player with Apple Music-inspired glassmorphism, synced lyrics editing, and native OS media integration (MPRIS/SMTC). Rust-powered audio engine.
-`Tauri` `Rust` `React 19`
-
+An ultra-fast, offline-first desktop music player with Apple Music-inspired glassmorphism, synced lyrics editing, and native OS media integration (MPRIS/SMTC). 
 </td>
 <td width="50%" valign="top">
 
 **[📊 Survey Os Kenya](https://github.com/Michael-Mathu/Survey-Os-Kenya)**
-A Practice & Project Management Operating System built specifically for Kenyan licensed land surveyors and surveying firms. It digitizes and streamlines the entire surveying workflow—from client acquisition and job management to field data collection, financial processing, and regulatory compliance.
+A Practice & Project Management Operating System built specifically for Kenyan licensed land surveyors and surveying firms. It digitizes and streamlines the entire surveying workflow
 </td>
 </tr>
 </table>
