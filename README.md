@@ -64,8 +64,7 @@ An ultra-fast, offline-first desktop music player with Apple Music-inspired glas
 <td width="50%" valign="top">
 
 **[📊 Survey Os Kenya](https://github.com/Michael-Mathu/Survey-Os-Kenya)**
-⚠️ *This repo link returned a 404 — it may be private, renamed, or the URL is slightly different. Double-check the exact repo name/case and I'll slot in the real details.*
-
+A Practice & Project Management Operating System built specifically for Kenyan licensed land surveyors and surveying firms. It digitizes and streamlines the entire surveying workflow—from client acquisition and job management to field data collection, financial processing, and regulatory compliance.
 </td>
 </tr>
 </table>
